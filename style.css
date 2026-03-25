@@ -1,0 +1,13 @@
+.center{
+    text-align: center;
+}
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.bg-gray{
+    background-color: gray;
+}
+.table{
+    width: 100%;
+}
